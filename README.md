@@ -320,6 +320,7 @@ Curated list of resources to start and grow your startup.
 - [Zoho CRM](https://www.zoho.com/crm/) — Affordable and deeply customizable CRM
 - [Apollo.io](https://www.apollo.io/) — Outbound prospecting with a database of 275M+ contacts
 - [Clay](https://www.clay.com/) — Data enrichment and AI-powered outbound automation
+- [Bid/No-Bid Decision Checklist](https://github.com/1297ABY5/bid-no-bid-decision-checklist) — Markdown checklist for founders deciding whether a tender or RFP is worth bidding on, with 5 knockout checks and 12 weighted criteria
 
 ## Customer Support
 
